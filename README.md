@@ -27,4 +27,4 @@ A personal IT infrastructure lab built and tested on Linux with Docker Compose. 
 **Português:** Tenho experiência em suporte de TI e estou me aprofundando em infraestrutura, redes, monitoramento e automação. O InfraLab reúne meus estudos práticos e os resultados dos testes que realizei em um ambiente Linux.
 
 
-[View InfraLab on GitHub](https://github.com/RafaelAtaide32/InfraLab) · [v1.0.0 release](https://github.com/RafaelAtaide32/InfraLab/releases/tag/v1.0.0)
+[View InfraLab on GitHub](https://github.com/rataideops/InfraLab) · [v1.0.0 release](https://github.com/rataideops/InfraLab/releases/tag/v1.0.0)
